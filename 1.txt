@@ -1,0 +1,14 @@
+class Employee:
+def __init__(self,eid,enam,esal):
+    self.eid =eid
+    self.ename = ename
+    self.esal = esal
+
+class Employee{
+         int empid;
+         string empname;
+         int empsal;
+         public Employee(int empid,string empname,int empsal){
+         this.empid = empid;
+         this.empname = empname;
+         this.empsal = empsal; 
